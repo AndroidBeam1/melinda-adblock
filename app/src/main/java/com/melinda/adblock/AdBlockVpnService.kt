@@ -82,7 +82,7 @@ class AdBlockVpnService : VpnService() {
             stopSelf()
             return
         }
-        AdBlockStats.loadCounters(this)
+        AdBlockStore.loadCounters(this)
         Blocklist.load(this)
         running = true
         stopRequested = false
